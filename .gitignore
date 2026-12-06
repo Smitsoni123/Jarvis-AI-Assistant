@@ -1,0 +1,26 @@
+
+# Python virtual environments
+.venv/
+.venv313/
+venv/
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Temporary audio
+*.mp3
+*.wav
+temp/
+
+# IDE settings
+.vscode/
+.idea/
+
+# Logs
+*.log

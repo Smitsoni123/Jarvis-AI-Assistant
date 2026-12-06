@@ -1,0 +1,14 @@
+SpeechRecognition>=3.10
+PyAudio>=0.2.13
+gTTS>=2.5
+pygame>=2.5
+pyttsx3>=2.90
+requests>=2.31
+pyautogui>=0.9.54
+pyperclip>=1.8
+pywinauto>=0.6.8
+comtypes>=1.2
+pywin32>=306; sys_platform == "win32"
+audioop-lts; python_version >= "3.13"
+standard-aifc; python_version >= "3.13"
+standard-chunk; python_version >= "3.13"
